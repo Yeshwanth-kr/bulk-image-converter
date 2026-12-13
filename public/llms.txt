@@ -1,0 +1,12 @@
+# BulkImageConvert
+
+> Free, 100% client-side batch image format converter and responsive srcset asset pipeline built with React 19, Vite 8, Tailwind CSS 4, HTML5 Canvas, and JSZip.
+
+- Live Application: https://convert.yeshwanth.net/
+- Source Code: https://github.com/Yeshwanth-kr/bulk-image-converter
+- Author: V Yeshwanth Krishna (https://yeshwanth.net/)
+
+## Core Capabilities
+- **Batch Format Conversion:** Convert multiple WebP, PNG, and JPG/JPEG files simultaneously in browser RAM with adjustable compression quality and automatic white alpha-channel flattening for JPEG output.
+- **Developer Mode (Responsive Breakpoints):** Generates multi-width WebP variants (`444px`, `553px`, `1100px`) without upscaling smaller originals and organizes them into per-asset folders inside a downloadable ZIP archive.
+- **Zero-Server Privacy:** All image decoding, resizing, and ZIP packaging execute locally via the HTML5 Canvas API and JSZip; zero files are uploaded to external servers.

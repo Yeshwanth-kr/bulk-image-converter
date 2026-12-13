@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:convert.yeshwanth.net:documentation:llms",
+      "displayName": "BulkImageConvert Documentation & Capabilities",
+      "type": "text/markdown",
+      "url": "https://convert.yeshwanth.net/llms.txt",
+      "representativeQueries": [
+        "How does BulkImageConvert batch convert WebP, JPG, and PNG images?",
+        "How does Developer Mode generate responsive srcset image folders?",
+        "Are images uploaded to a server when using convert.yeshwanth.net?"
+      ]
+    }
+  ]
+}

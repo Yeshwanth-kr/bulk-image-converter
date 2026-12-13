@@ -2,13 +2,12 @@ version: 2
 updates:
   # 1. Automate updates for npm dependencies
   - package-ecosystem: "npm"
-    directory: "/" # Location of package.json
+    directory: "/"
     schedule:
-      interval: "weekly" # Options: daily, weekly, monthly
+      interval: "weekly"
     open-pull-requests-limit: 15
-    # Automatically assign yourself to the PRs
     assignees:
-      - "Yeshwanth-kr" 
+      - "Yeshwanth-kr"
 
   # 2. Automate updates for your GitHub Actions
   - package-ecosystem: "github-actions"
@@ -18,8 +17,10 @@ updates:
     assignees:
       - "Yeshwanth-kr"
 
-  # 3. Automate updates for Docker (Since you added a Dockerfile)
+  # 3. Automate updates for Docker
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
       interval: "weekly"
+    assignees:
+      - "Yeshwanth-kr"

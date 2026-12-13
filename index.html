@@ -15,6 +15,7 @@
     <meta name="author" content="V Yeshwanth Krishna" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://convert.yeshwanth.net/" />
+    <link rel="ard" href="/.well-known/ard.json" />
     <meta name="theme-color" content="#0f172a" />
 
     <!-- Open Graph -->
@@ -40,11 +41,12 @@
       content="Batch convert WebP, JPG, and PNG images or generate responsive srcset folders directly in your browser."
     />
 
-    <!-- Icon -->
-    <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📷</text></svg>"
-    />
+    <!-- Icons -->
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="BulkConvert" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <!-- Structured Data: WebApplication -->
     <script type="application/ld+json">
@@ -56,6 +58,11 @@
         "description": "Browser-based batch image format converter and responsive srcset breakpoint generator powered by HTML5 Canvas and JSZip.",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
         "author": {
           "@type": "Person",
           "name": "V Yeshwanth Krishna",
